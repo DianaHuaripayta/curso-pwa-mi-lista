@@ -1,0 +1,7 @@
+body { font-family: system-ui, sans-serif; background: #FFF8EE; color: #2A2622; max-width: 480px; margin: 0 auto; padding: 24px; }
+h1 { color: #E0463F; }
+form { display: flex; gap: 8px; }
+input { flex: 1; padding: 12px; font-size: 18px; border: 2px solid #2A2622; border-radius: 10px; }
+button { padding: 12px 18px; font-size: 18px; background: #E0463F; color: #fff; border: 0; border-radius: 10px; }
+ul { list-style: none; padding: 0; }
+li { background: #fff; margin: 8px 0; padding: 14px; border-radius: 10px; font-size: 18px; box-shadow: 0 2px 0 rgba(0,0,0,.1); cursor: pointer; }
