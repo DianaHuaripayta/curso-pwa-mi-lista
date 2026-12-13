@@ -2,6 +2,8 @@
 
 Código completo del curso **"PWA desde cero"**: una lista de compras hecha con HTML, CSS y JavaScript (sin frameworks) que se instala en el celular y en la computadora, y funciona sin internet.
 
+> ➡️ **Siguiente curso:** APIs y fetch desde cero, con esta misma app: [curso-api-mi-lista](https://github.com/DianaHuaripayta/curso-api-mi-lista)
+
 ## Archivos
 
 | Archivo | Para qué sirve |
